@@ -157,3 +157,16 @@ accuracy by about one point.
 The code is released under the [Apache-2.0 license](LICENSE). Some prompts are adapted from WorldMM, EgoMemReason
 and MM-Lifelong, as noted in the code. The data on Hugging Face is derived from the original benchmarks and follows
 their licenses.
+
+## Citation
+
+If you find this work useful, please cite:
+
+```bibtex
+@article{zhang2026searching,
+  title={Searching Ultra-Long Videos with Decision Models},
+  author={Zhang, Ce and Li, Baiqi and Ha, Seongsu and Bertasius, Gedas},
+  journal={arXiv preprint arXiv:2611.33368},
+  year={2026}
+}
+```
